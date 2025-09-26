@@ -1,0 +1,69 @@
+h1{
+    background-color: #e2aa74;
+    margin: 50px;
+    height: 80px;
+    width: 590px;
+    text-align: center;
+}
+
+h2{
+    position: relative;
+    background-color: rgb(248, 225, 183);
+    margin: 50px;
+    height: 30px;
+    bottom: 70px;
+    width: 590px;
+}
+
+.recetas{
+    position: relative;
+    background-color: rgb(255, 241, 215);
+    margin: 50px;
+    width: 550px;
+    height: 200px;
+    bottom: 120px;
+
+}
+
+ul{
+    font-size: 20px;
+}
+
+
+h3{
+    background-color: #e2aa74;
+    margin: 50px;
+    height: 80px;
+    width: 590px;
+    text-align: center;
+    font-size: 40px;
+}
+
+h4{
+    position: relative;
+    background-color: rgb(248, 225, 183);
+    margin: 50px;
+    height: 30px;
+    bottom: 70px;
+    width: 590px;
+    font-size: 20px;
+}
+
+.ingre{
+    position: relative;
+    background-color: rgb(255, 241, 215);
+    margin: 50px;
+    width: 550px;
+    height: 200px;
+    bottom: 120px;
+}
+
+.boton-volver{
+    background-color: #f8db57;
+
+}
+
+h5{
+    font-size: 30px;
+    color:#f17d10;
+}
